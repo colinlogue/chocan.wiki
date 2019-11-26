@@ -9,5 +9,5 @@ All the methods that extend `DataSource` should implement this API. Using a made
 ## Instance methods
 | Return type         | Name and parameters | Description
 | ------------------- | ------------------- | -----------
-| void                | display()           | Prints a series of lines to the console, one line per data column.
+| void                | display()           | Prints a series of lines to the console displaying the column values, one line per data column.
 | boolean             | write()             | Writes the data to the database. If it is a newly created object, creates a new row, otherwise updates the row.
